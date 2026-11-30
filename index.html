@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e3a8a">
+  <meta name="description"
+    content="A smart city-wide lost and found system that helps people reconnect with their belongings.">
+  <title>Lost &amp; Found | Citywide Item Recovery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Lost and Found home">
+      <img src="images/Logo.png" alt="">
+      <span>Lost &amp; Found</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"
+      aria-controls="site-menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-menu" id="site-menu" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+      <a href="#services">Report Lost</a>
+      <a href="#services">Report Found</a>
+      <div class="menu-actions">
+        <a class="login-link" href="#community">Login</a>
+        <a class="button button-small" href="#community">Sign Up</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Welcome">
+      <div class="hero-carousel">
+        <article class="hero-slide" style="--hero-image:url('images/hero-images/1.jpg')">
+          <div class="hero-copy">
+            <h1>Lost Items Reunited With Owners</h1>
+            <p class="hero-subtitle">A Smart City-Wide Lost &amp; Found System</p>
+            <p class="hero-description">Report lost belongings instantly and connect with verified finders through a
+              secure digital platform designed for speed, trust, and reliability.</p>
+          </div>
+        </article>
+        <article class="hero-slide" style="--hero-image:url('images/hero-images/2.jpg')">
+          <div class="hero-copy">
+            <h1>Report Lost Or Found In Seconds</h1>
+            <p class="hero-subtitle">Simple. Secure. Efficient.</p>
+            <p class="hero-description">Post lost or found items with accurate details and location tagging to maximize
+              the chance of a safe return.</p>
+          </div>
+        </article>
+        <article class="hero-slide" style="--hero-image:url('images/hero-images/3.jpg')">
+          <div class="hero-copy">
+            <h1>Find What Matters, Faster</h1>
+            <p class="hero-subtitle">Smart Matching Across Your Community</p>
+            <p class="hero-description">Bring people and their belongings together with a clear, connected way to share
+              and discover item reports.</p>
+          </div>
+        </article>
+        <article class="hero-slide" style="--hero-image:url('images/hero-images/4.jpg')">
+          <div class="hero-copy">
+            <h1>Safe Recovery With Verified Users</h1>
+            <p class="hero-subtitle">Trust Built Into The System</p>
+            <p class="hero-description">Every interaction is protected with user verification and controlled
+              communication for safe item recovery.</p>
+          </div>
+        </article>
+        <article class="hero-slide" style="--hero-image:url('images/hero-images/5.jpg')">
+          <div class="hero-copy">
+            <h1>Every Lost Item Has A Way Home</h1>
+            <p class="hero-subtitle">Together, We Make It Happen</p>
+            <p class="hero-description">Join a more helpful community and make reporting, tracking, and returning
+              belongings easier for everyone.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <div class="about-copy" data-aos="fade-right">
+        <span class="eyebrow">A better way to reconnect</span>
+        <h2>About System</h2>
+        <p class="lead">A secure, intelligent platform designed to reconnect people.</p>
+        <p>Our Lost &amp; Found System is built to help individuals recover lost belongings in a fast, reliable, and
+          transparent way. By connecting item owners with verified finders, the platform removes uncertainty and delays.
+        </p>
+        <p>Users can report lost or found items in seconds, track updates in real time, and communicate securely.
+          Location-based reporting and smart notifications ensure accurate matching.</p>
+        <p>Designed for smart cities, institutions, and communities, the system promotes trust, responsibility, and
+          social cooperation.</p>
+        <a class="button" href="#services">Explore the system <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="about-gallery" data-aos="fade-left">
+        <div class="about-carousel">
+          <img src="images/about-images/1.jpg" alt="A lost item being returned to its owner">
+          <img src="images/about-images/2.jpg" alt="A person looking for a misplaced belonging">
+          <img src="images/about-images/3.avif" alt="A community member helping reunite a lost item">
+        </div>
+        <div class="gallery-controls">
+          <button type="button" class="gallery-prev" aria-label="Previous image">← Previous</button>
+          <button type="button" class="gallery-next" aria-label="Next image">Next →</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="progress section-pad">
+      <div class="section-heading" data-aos="fade-up">
+        <span class="eyebrow">Small actions, real impact</span>
+        <h2>Our Progress</h2>
+        <p>Track the impact and achievements of our platform in real time. See how we are delivering results and
+          improving outcomes every day.</p>
+      </div>
+      <div class="stats-grid">
+        <article class="stat-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="stat-icon" aria-hidden="true">▤</div>
+          <div class="stat-number" data-count="1200">0</div>
+          <h3>Total Cases</h3>
+          <span class="stat-label">Total Cases</span>
+        </article>
+        <article class="stat-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="stat-icon" aria-hidden="true">✓</div>
+          <div class="stat-number" data-count="850">0</div>
+          <h3>Covered Cases</h3>
+          <span class="stat-label">Covered Cases</span>
+        </article>
+        <article class="stat-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="stat-icon" aria-hidden="true">◷</div>
+          <div class="stat-number" data-count="350">0</div>
+          <h3>Pending Cases</h3>
+          <span class="stat-label">Pending Cases</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="testimonials section-pad">
+      <div class="section-heading" data-aos="fade-up">
+        <span class="eyebrow">Kind words from our community</span>
+        <h2>Testimonials</h2>
+      </div>
+      <div class="testimonial-carousel">
+        <article class="testimonial-card">
+          <div class="quote-mark">“</div>
+          <p>It has survived not only five centuries. This platform made it simple to share the details and get my lost
+            item back.</p>
+          <div class="client"><img src="images/testimonials-images/1.jpg" alt="">
+            <div><strong>Community member</strong><span>Verified user</span></div>
+          </div>
+        </article>
+        <article class="testimonial-card">
+          <div class="quote-mark">“</div>
+          <p>I found a wallet near the station and was able to report it quickly. The matching process helped it find
+            its owner.</p>
+          <div class="client"><img src="images/testimonials-images/1.jpg" alt="">
+            <div><strong>Helpful finder</strong><span>Verified user</span></div>
+          </div>
+        </article>
+        <article class="testimonial-card">
+          <div class="quote-mark">“</div>
+          <p>A reassuring, straightforward way to help people in our city. I would recommend it to anyone who has lost
+            something.</p>
+          <div class="client"><img src="images/testimonials-images/1.jpg" alt="">
+            <div><strong>Happy neighbor</strong><span>Community member</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="testimonial-controls">
+        <button type="button" class="testimonial-prev" aria-label="Previous testimonial">←</button>
+        <button type="button" class="testimonial-next" aria-label="Next testimonial">→</button>
+      </div>
+    </section>
+
+    <section class="services section-pad" id="services">
+      <div class="section-heading" data-aos="fade-up">
+        <span class="eyebrow">System Services</span>
+        <h2>City Wide Lost &amp; Found Features</h2>
+        <p>Our system provides a smart, secure, and connected experience for reporting, tracking, and recovering lost
+          items across the city.</p>
+      </div>
+      <div class="feature-layout">
+        <div class="feature-column feature-column-left">
+          <article class="feature-card" data-aos="fade-right">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="10.8" cy="10.8" r="6.3"></circle>
+                <path d="m16 16 4.2 4.2M8.5 10.8h4.6M10.8 8.5v4.6"></path>
+              </svg></span>
+            <div>
+              <h3>Lost Item Reporting</h3>
+              <p>Instantly report lost belongings to notify nearby users and authorities.</p>
+            </div>
+          </article>
+          <article class="feature-card" data-aos="fade-right" data-aos-delay="80">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 8.5 12 4l8 4.5v9L12 22l-8-4.5zM4.3 8.7 12 13l7.7-4.3M12 13v8.5M12 4v9"></path>
+                <path d="m9.5 6.1 8 4.5"></path>
+              </svg></span>
+            <div>
+              <h3>Found Item Submission</h3>
+              <p>Upload found items and reconnect them with their rightful owners.</p>
+            </div>
+          </article>
+          <article class="feature-card" data-aos="fade-right" data-aos-delay="160">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 10.2c0 5-7 10.4-7 10.4S5 15.2 5 10.2a7 7 0 1 1 14 0Z"></path>
+                <circle cx="12" cy="10" r="2.3"></circle>
+              </svg></span>
+            <div>
+              <h3>Location Tracking</h3>
+              <p>Track lost and found items using accurate geolocation tools.</p>
+            </div>
+          </article>
+          <article class="feature-card" data-aos="fade-right" data-aos-delay="240">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"></path>
+                <path d="M12 3V1"></path>
+              </svg></span>
+            <div>
+              <h3>Real-Time Notifications</h3>
+              <p>Receive instant alerts about nearby lost and found items.</p>
+            </div>
+          </article>
+        </div>
+        <div class="feature-image" aria-hidden="true">
+          <img src="images/features-images/1.webp" alt="">
+        </div>
+        <div class="feature-column feature-column-right">
+          <article class="feature-card" data-aos="fade-left">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m12 3 7 3v5c0 4.7-3 8-7 10-4-2-7-5.3-7-10V6l7-3Z"></path>
+                <path d="m8.7 11.8 2.2 2.2 4.5-4.7"></path>
+              </svg></span>
+            <div>
+              <h3>Secure &amp; Verified</h3>
+              <p>Reports are verified to ensure authenticity and prevent misuse.</p>
+            </div>
+          </article>
+          <article class="feature-card" data-aos="fade-left" data-aos-delay="80">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 18.5h12a3.5 3.5 0 0 0 .4-7 6.5 6.5 0 0 0-12.6-1.1A4.3 4.3 0 0 0 6 18.5Z"></path>
+                <path d="M12 11v7m-2.5-2.5L12 18l2.5-2.5"></path>
+              </svg></span>
+            <div>
+              <h3>Cloud Storage</h3>
+              <p>Item reports are stored securely for quick retrieval anytime.</p>
+            </div>
+          </article>
+          <article class="feature-card" data-aos="fade-left" data-aos-delay="160">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="6.5" y="2.5" width="11" height="19" rx="2"></rect>
+                <path d="M10 5h4m-3 13h2"></path>
+              </svg></span>
+            <div>
+              <h3>Mobile-Friendly</h3>
+              <p>Access and manage lost and found reports directly from your phone.</p>
+            </div>
+          </article>
+          <article class="feature-card" data-aos="fade-left" data-aos-delay="240">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.5 8.8c0 5.2-8.5 11-8.5 11s-8.5-5.8-8.5-11a4.6 4.6 0 0 1 8.5-2.4 4.6 4.6 0 0 1 8.5 2.4Z">
+                </path>
+              </svg></span>
+            <div>
+              <h3>Community Support</h3>
+              <p>Engage with other users to maximize recovery chances of items.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-promo section-pad">
+      <div class="app-copy" data-aos="fade-right">
+        <span class="eyebrow eyebrow-light">Coming soon</span>
+        <h2>Mobile App<br><span>Coming Soon</span></h2>
+        <p>Experience the future of city-wide lost &amp; found management. Our upcoming mobile application will allow
+          you to report, track, and recover lost items instantly — anytime, anywhere.</p>
+        <a class="button button-light" href="#community">Get updates <span aria-hidden="true">→</span></a>
+      </div>
+      <img class="app-preview" data-aos="fade-left" src="images/mobile-app-images/1.png"
+        alt="Preview of the Lost and Found mobile app">
+    </section>
+
+    <section class="community section-pad" id="community">
+      <div class="section-heading" data-aos="fade-up">
+        <span class="eyebrow">Stories that bring us together</span>
+        <h2>Community Reviews</h2>
+        <p>Real feedback from users who successfully reconnected with their lost belongings through our Lost &amp; Found
+          system.</p>
+      </div>
+      <div class="community-layout">
+        <img class="community-image" data-aos="fade-right" src="images/community-reviews-images/1.jpg"
+          alt="A community member searching for a lost item">
+        <div class="review-panel" data-aos="fade-left">
+          <form class="review-form">
+            <label class="sr-only" for="review-text">Share your experience</label>
+            <input id="review-text" type="text" maxlength="180" placeholder="Share your experience..." required>
+            <button type="submit" class="button">Post</button>
+          </form>
+          <div class="review-list" aria-live="polite">
+            <p class="empty-reviews">No reviews yet. Be the first!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section-pad" id="faq">
+      <div class="faq-layout">
+        <div class="faq-copy" data-aos="fade-right">
+          <span class="eyebrow">Need a hand?</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>Find answers to the most common questions about our City Wide Lost &amp; Found platform.</p>
+          <div class="faq-list">
+            <details open>
+              <summary>How do I report a lost item?</summary>
+              <p>You can report a lost item through the Lost Item Reporting section by sharing the details and location
+                of the item.</p>
+            </details>
+            <details>
+              <summary>How do I submit a found item?</summary>
+              <p>Go to Found Item Submission, provide an image and details of the item, and our system will help match
+                it with its rightful owner.</p>
+            </details>
+            <details>
+              <summary>How does the Smart Matching System work?</summary>
+              <p>Our matching system connects lost and found reports using location, description, and time to maximize
+                recovery chances.</p>
+            </details>
+            <details>
+              <summary>Will I get alerts for lost items in my area?</summary>
+              <p>Citywide alerts send you updates about lost and found items nearby so you never miss an important
+                match.</p>
+            </details>
+          </div>
+        </div>
+        <img class="faq-image" data-aos="fade-left" src="images/faq-images/1.jpg" alt="Frequently asked questions">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="footer-brand" href="#home">CityWide Lost &amp; Found</a>
+        <p>Helping communities reconnect with their lost belongings through smart matching, real-time alerts, and secure
+          reporting.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a><a href="#services">Report Lost Item</a><a href="#services">Submit Found Item</a><a
+          href="#faq">FAQ</a>
+      </div>
+      <div>
+        <h3>Support</h3>
+        <a href="#contact">Privacy Policy</a><a href="#contact">Terms &amp; Conditions</a><a href="#faq">Help
+          Center</a><a href="#contact">Contact Us</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>⌖ &nbsp; Bahawalpur, Pakistan</p>
+        <p>✉ &nbsp; ahmad01farooq@gmail.com</p>
+        <p>☎ &nbsp; +92 323 6737811</p>
+        <div class="social-links" aria-label="Social media"><a href="#contact" aria-label="Facebook">f</a><a
+            href="#contact" aria-label="Instagram">◎</a><a href="#contact" aria-label="Twitter">𝕏</a></div>
+      </div>
+    </div>
+    <div class="copyright">© 2026 CityWide Lost &amp; Found. All Rights Reserved.</div>
+  </footer>
+
+  <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
